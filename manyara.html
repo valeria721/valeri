@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serengeti Safari Adventure</title>
+
+  <style>
+    :root {
+      --orange: #955d29;
+      --orange-dark: #5f3d29;
+      --blue: #103565;
+      --blue-dark: #0a4ca3;
+      --cream: #fff8f0;
+      --text: #1f2937;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: linear-gradient(135deg, #fff8f0, #eef6ff);
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+      color: white;
+      padding: 20px 0 60px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 40px;
+    }
+
+    nav .logo {
+      font-size: 1.6rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      margin-bottom: 20px;
+      max-width: 560px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--blue);
+      color: white;
+      padding: 12px 20px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .hero img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    }
+
+    section {
+      padding: 70px 0;
+    }
+
+    .section-orange {
+      background: linear-gradient(135deg, #87653b, #645445);
+      color: white;
+    }
+
+    .section-blue {
+      background: linear-gradient(135deg, #4f95ff, var(--blue));
+      color: white;
+    }
+
+    .section-card {
+      background: white;
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    img, iframe, video {
+      width: 100%;
+      border-radius: 18px;
+      display: block;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.88);
+      color: var(--text);
+      border-radius: 18px;
+      padding: 18px;
+    }
+
+    .card h3 { margin-bottom: 10px; color: var(--blue-dark); }
+
+    .video-wrap {
+      background: white;
+      padding: 18px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    }
+
+    footer {
+      background: #0d2f5f;
+      color: white;
+      text-align: center;
+      padding: 24px 0;
+    }
+
+    @media (max-width: 800px) {
+      .hero, .grid-2, .grid-3 {
+        grid-template-columns: 1fr;
+      }
+      nav { flex-direction: column; gap: 12px; }
+      nav ul { flex-wrap: wrap; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Serengeti Safari</div>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="hero" id="home">
+        <div>
+          <h1>Discover the Wild Heart of Africa</h1>
+          <p>Enjoy exciting safari tours, golden sunsets, and unforgettable wildlife encounters with elephants, lions, and more.</p>
+          <a class="btn" href="#experience">Book Your Tour</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1100&q=80" alt="Wildlife safari landscape" />
+      </div>
+    </div>
+  </header>
+
+  <section class="section-orange" id="about">
+    <div class="container grid-2">
+      <div class="section-card">
+        <h2>Why Choose Our Safari?</h2>
+        <p>Our guided adventures take you through open plains, riverbanks, and hidden trails where majestic animals roam freely.</p>
+        <br />
+        <p>Watch elephants crossing the grasslands and lions resting under the sun in one unforgettable journey.</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=1000&q=80" alt="Elephants in the wild" />
+    </div>
+  </section>
+
+  <section class="section-blue" id="experience">
+    <div class="container">
+      <h2 style="margin-bottom: 24px;">Safari Highlights</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Elephant Trails</h3>
+          <p>Walk beside giant herds moving across the savannah.</p>
+        </div>
+        <div class="card">
+          <h3>Lion Sightings</h3>
+          <p>Spot powerful lions in their natural habitat at sunrise.</p>
+        </div>
+        <div class="card">
+          <h3>Golden Dusk Tours</h3>
+          <p>Enjoy breathtaking views and quiet evenings in the wild.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container grid-2">
+      <div class="video-wrap">
+        <h2 style="margin-bottom: 12px; color: var(--blue-dark);">Wildlife Video</h2>
+        <iframe height="315" src="tanzania wild.mp4.mp4" title="Wildlife safari video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="section-card">
+        <h2>Plan Your Adventure</h2>
+        <p>Book a luxury safari package and experience the beauty of the Serengeti in style.</p>
+        <br />
+        <p>Call us today or visit our safari desk for seasonal offers and guided tour times.</p>
+        <br />
+        <a class="btn" href="mailto:info@serengetisafari.com">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>Serengeti Safari © 2026 | Adventure, Nature, and Wildlife</p>
+    </div>
+  </footer>
+</body>
+</html>
